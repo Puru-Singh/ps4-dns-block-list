@@ -41,6 +41,14 @@ The list targets several categories of PlayStation domains:
 2. Add the domains to your blacklist.
 3. Restart DNS services to apply changes.
 
+### With OpenWrt adblock-fast
+
+1. In LuCI, open **Services → Adblock Fast** and add a new block-list source.
+2. Set its name to **PS4 DNS Block List**, choose **Block** as the action, and paste the [raw `dnsm.txt` URL](https://raw.githubusercontent.com/Puru-Singh/ps4-dns-block-list/main/dnsm.txt) into the URL field.
+3. Enable the source, select **Save & Apply**, and restart adblock-fast to load the list.
+
+The list uses one domain per line, a format supported by [adblock-fast](https://docs.mossdef.org/adblock-fast/#recognized-remote-allowblock-list-file-formats).
+
 ## Disclaimer
 
 Blocking these domains may disable access to certain features, such as:
